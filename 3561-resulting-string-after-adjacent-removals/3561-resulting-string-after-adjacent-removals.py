@@ -1,16 +1,14 @@
 class Solution:
     def resultingString(self, s: str) -> str:
         st = []
+        adj = {
+            'a': ['z', 'b'],
+            'z': ['a', 'y']
+        }
 
         for c in s:
-            if c == 'a':
-                if st and (st[-1] == 'z' or st[-1] == 'b'):
-                    st.pop()
-                else:
-                    st.append(c)
-                continue
-            if c == 'z':
-                if st and (st[-1] == 'a' or st[-1] == 'y'):
+            if c == 'a' or c == 'z':
+                if st and (st[-1] in adj[c]):
                     st.pop()
                 else:
                     st.append(c)
