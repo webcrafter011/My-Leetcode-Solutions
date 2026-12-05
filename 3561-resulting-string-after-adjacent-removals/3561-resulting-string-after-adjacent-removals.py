@@ -6,14 +6,14 @@ class Solution:
             if c == 'a':
                 if st and (st[-1] == 'z' or st[-1] == 'b'):
                     st.pop()
-                    continue
-                st.append(c)
+                else:
+                    st.append(c)
                 continue
             if c == 'z':
                 if st and (st[-1] == 'a' or st[-1] == 'y'):
                     st.pop()
-                    continue
-                st.append(c)
+                else:
+                    st.append(c)
                 continue
 
             if st and (ord(st[-1]) == (ord(c) - 1) or ord(st[-1]) == (ord(c) + 1)):
