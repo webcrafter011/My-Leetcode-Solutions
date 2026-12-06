@@ -1,47 +1,39 @@
-import heapq
-
 class Twitter:
 
     def __init__(self):
-        self.count = 0
-        self.tweetMap = defaultdict(list)
-        self.followMap = defaultdict(set)
+        self.cnt = 0
+        self.followee = defaultdict(set) # user -> users followed by that user
+        self.tweets = defaultdict(list) # user -> [count of the tweet, tweetId]
+        
 
     def postTweet(self, userId: int, tweetId: int) -> None:
-        self.tweetMap[userId].append([self.count, tweetId])
-        self.count -= 1
+        self.tweets[userId].append([self.cnt, tweetId])
+        self.cnt -= 1
 
-    def getNewsFeed(self, userId: int) -> List[int]:
+    def getNewsFeed(self, userId: int) -> list[int]:
+        heap = self.tweets[userId][::]
         res = []
-        minHeap = [] # to get latest tweets from all followees including self
 
-        self.followMap[userId].add(userId)
-        for followeeId in self.followMap[userId]:
-            if followeeId in self.tweetMap:
-                index = len(self.tweetMap[followeeId]) - 1
-                count, tweetId = self.tweetMap[followeeId][index]
-                heapq.heappush(minHeap, (count, tweetId, followeeId, index - 1))
+        for followeeId in self.followee[userId]:
+            heap.extend(self.tweets[followeeId])
+        
+        heapq.heapify(heap)
 
-        heapq.heapify(minHeap)
-        while minHeap and len(res) < 10:
-            count, tweetId, followeeId, index = heapq.heappop(minHeap)
+        while heap and len(res) < 10:
+            index, tweetId = heapq.heappop(heap)
             res.append(tweetId)
-            if index >= 0:
-                count, tweetId = self.tweetMap[followeeId][index]
-                heapq.heappush(minHeap, (count, tweetId, followeeId, index - 1))
-                     
+        
         return res
+        
 
     def follow(self, followerId: int, followeeId: int) -> None:
-        self.followMap[followerId].add(followeeId)
+        # follower means the person who is following 
+        # followee means the person who is being followed by the follower 
+        self.followee[followerId].add(followeeId)
 
     def unfollow(self, followerId: int, followeeId: int) -> None:
-        if followeeId in self.followMap[followerId]:
-            self.followMap[followerId].remove(followeeId)
+        # follower means the person who is following 
+        # followee means the person who is being followed by the follower 
+        self.followee[followerId].discard(followeeId)
 
-# Your Twitter object will be instantiated and called as such:
-# obj = Twitter()
-# obj.postTweet(userId,tweetId)
-# param_2 = obj.getNewsFeed(userId)
-# obj.follow(followerId,followeeId)
-# obj.unfollow(followerId,followeeId)
+
