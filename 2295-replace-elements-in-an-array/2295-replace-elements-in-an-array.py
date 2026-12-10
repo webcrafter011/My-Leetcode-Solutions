@@ -5,13 +5,9 @@ class Solution:
         for i in range(n):
             mappings[nums[i]] = i
         
-        
-        for op in operations:
-            i = mappings[op[0]]
-            del mappings[op[0]]
-            mappings[op[1]] = i
-        
-        for key, val in mappings.items():
-            nums[val] = key
+        for old, new in operations:
+            i = mappings[old]
+            nums[i] = new
+            mappings[new] = i
         
         return nums
