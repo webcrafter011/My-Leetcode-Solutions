@@ -6,7 +6,8 @@ class Solution:
             mappings[nums[i]] = i
         
         for old, new in operations:
-            nums[mappings[old]] = new
-            mappings[new] = mappings[old]
+            i = mappings[old]
+            nums[i] = new
+            mappings[new] = i
         
         return nums
