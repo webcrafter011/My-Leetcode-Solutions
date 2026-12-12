@@ -1,6 +1,8 @@
 class Solution:
     def maxProduct(self, nums: list[int]) -> int:
+        rep = 10 ** 5
+
         abs_num = [abs(num) for num in nums]
-        abs_num.sort()
+        l1, l2 = heapq.nlargest(2, abs_num)
         
-        return 10 ** 5 * abs_num[-1] * abs_num[-2]
+        return 10 ** 5 * l1 * l2
