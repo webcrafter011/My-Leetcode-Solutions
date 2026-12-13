@@ -7,6 +7,6 @@ class Solution:
         res = list(s)
 
         for i in range(1, n, 2):
-            res[i] = shift(res[i - 1], res[i])
+            res[i] = chr(ord(res[i - 1]) + int(res[i]))
 
         return ''.join(res)
