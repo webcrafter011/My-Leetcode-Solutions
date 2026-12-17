@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -1132,6 +1133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Counting Sort
 | Problem Name | Difficulty |
