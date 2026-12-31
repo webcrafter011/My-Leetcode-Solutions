@@ -1178,6 +1178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3310-remove-methods-from-project](https://github.com/webcrafter011/My-Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
